@@ -90,7 +90,7 @@ transition group允许我们将整个ViewGroup作为一个整体来变换。如�
 以下图为例，在整个过程中，用户的头像先是作为一个单独的元素渐渐的进入到下一个界面，而在返回的时候他又是和其他元素一起作为一个整体被动画。
 google play Games 中貌似用的是 transition group 来实现将屏幕分成两半的效果。
 
-!Content Transition 2](https://raw.githubusercontent.com/OCNYang/Android-Animation-Set/master/README_Res/ContentTransition2.gif?token=AQ83MvthOfl1J661noVbohE8dDcqWWprks5axIYUwA%3D%3D)
+![Content Transition 2](https://raw.githubusercontent.com/OCNYang/Android-Animation-Set/master/README_Res/ContentTransition2.gif?token=AQ83MvthOfl1J661noVbohE8dDcqWWprks5axIYUwA%3D%3D)
 
 有时候transition groups被用来修改一些Activity切换是出现的莫名其妙的bug。还是以上图为例，calling Activity 
 显示了封面图片的相册界面，而被调用activity则显示了一个header的背景图片，共享的封面图片，一个 webview。
