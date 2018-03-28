@@ -189,3 +189,6 @@ Activity 的切换动画。
     });
 
 这时候我们我们执行 diamante 逻辑之后就能发现 Activity 在切换的时候出现了动画效果，说明我们设置的 style 起作用了。
+
+**附录**  
+摘录自：[原文地址](https://blog.csdn.net/qq_23547831/article/details/51821159)
