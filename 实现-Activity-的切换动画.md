@@ -194,7 +194,8 @@ Activity 的切换动画。
 ## 四、使用 ActivityOptions 之后内置的动画效果通过 style 的方式
 ## 五、使用 ActivityOptions 动画共享组件的方式实现跳转 Activity 动画
 
-以上三、四、五、皆属于 转场动画范畴，请到 [**Ⅵ. Transition Animation / 转场动画 & 共享元素**](https://github.com/OCNYang/Android-Animation-Set/tree/master/transition-animation) 查看详细讲解。
+以上三、四、五、皆属于 转场动画范畴，  
+请到 [**《Ⅵ. Transition Animation / 转场动画 & 共享元素》**](https://github.com/OCNYang/Android-Animation-Set/tree/master/transition-animation) 查看详细讲解。
 
 **附录**  
 摘录自：[原文地址](https://blog.csdn.net/qq_23547831/article/details/51821159)
