@@ -331,3 +331,10 @@ S命令前面必须是一个C命令，或者是另一个S命令，才能达到�
   
 [SVG 贝塞尔曲线参考一](http://justcoding.iteye.com/blog/2226354)  
 [SVG 贝塞尔曲线参考二](http://www.zhangxinxu.com/wordpress/2014/06/deep-understand-svg-path-bezier-curves-command/)
+
+**快捷返回：**  
+Ⅷ. [AnimatedVectorDrawable / 矢量图动画](https://github.com/OCNYang/Android-Animation-Set/tree/master/vector-animation)
+
+[English explanation can go to read this article](https://www.androiddesignpatterns.com/2016/11/introduction-to-icon-animation-techniques.html) 
+or [AnimatedVectorDrawable](https://developer.android.com/reference/android/graphics/drawable/AnimatedVectorDrawable.html) 
+or [VectorDrawable](https://developer.android.com/reference/android/graphics/drawable/VectorDrawable.html)
