@@ -326,3 +326,7 @@ setValue方法源码：
 7. 在动画的监听器的onAnimationUpdate方法中设置所有属性的变化值，并通过RenderNode类优化绘制性能，最后刷新界面。
 
 现在应该比较清晰了吧，以上就是 ViewPropertyAnimator 内部的大概执行流程。好~，ViewPropertyAnimator 介绍到这。
+
+*快捷返回*  
+*Ⅲ. [Property Animation / 属性动画](https://github.com/OCNYang/Android-Animation-Set/tree/master/property-animation)*  
+*[English explanation can go to read this article](https://developer.android.com/guide/topics/graphics/prop-animation.html)*  
