@@ -116,3 +116,8 @@ google play Games 中貌似用的是 transition group 来实现将屏幕分成�
 **附录：**  
 本文转载自： [原文链接](http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0116/2320.html)  
 The address of the article in English： [Content Transitions In-Depth (part 2)](http://www.androiddesignpatterns.com/2014/12/activity-fragment-content-transitions-in-depth-part2.html)
+
+
+*快捷返回*  
+*Ⅲ. [Property Animation / 属性动画](https://github.com/OCNYang/Android-Animation-Set/tree/master/property-animation)*  
+*[English explanation can go to read this article](https://developer.android.com/guide/topics/graphics/prop-animation.html)*  
