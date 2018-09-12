@@ -2,4 +2,4 @@
 
 
 [![GitHub/OCNYang](http://obbu6r1mi.bkt.clouddn.com/ocnyang.png)](https://github.com/OCNYang)  
-更多开源库，访问 GitHub 首页。
+<center>更多开源库，访问 GitHub 首页</center>
