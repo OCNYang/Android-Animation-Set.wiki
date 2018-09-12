@@ -102,6 +102,6 @@ PathInterpolator的几种构造函数如下：
 
 例如当前B的百分比是33%，C的百分比是72%，那对应到单位正方形中以A作为原点，B点坐标就是(0.33,0)，C点坐标是(0.28,1)，所以可以创建PathInterpolator = new PathInterpolator（0.33, 0, 0.28,1）。这样就可以很方便的把交互给的参数转换成开发可以使用的插值器，不用再像以前那样需要一堆的数据然后进行转化。
 
-> 转载：
-> [http://redmine.meizu.com/documents/268](http://redmine.meizu.com/documents/268) (好像已经失效)
+> 转载：  
+> [http://redmine.meizu.com/documents/268](http://redmine.meizu.com/documents/268) (好像已经失效)  
 > [https://github.com/kenaiX/snowball/tree/master/PathInterpolator%E7%AE%80%E4%BB%8B](https://github.com/kenaiX/snowball/tree/master/PathInterpolator%E7%AE%80%E4%BB%8B) (发现的转载地址)
